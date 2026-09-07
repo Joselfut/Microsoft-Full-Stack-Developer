@@ -1,0 +1,26 @@
+bin/
+obj/
+.vscode/
+*.user
+*.suo
+*.log
+*.tmp
+
+# C/C++ debug and build artifacts
+*.d
+*.o
+*.obj
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.ilk
+*.map
+*.exp
+*.gch
+*.pch
+*.pdb
+*.dSYM/
+*.dwo
