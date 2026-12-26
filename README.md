@@ -30,14 +30,14 @@ This portfolio documents my progression in software development and full-stack f
  Project structure
 
 
-Microsoft-FullStack-Certification/
+Microsoft-Full-Stack-Developer/
 ├── 01-Student-Grade-Management-System/
 │   ├── Program.cs
 │   ├── StudentGradeManagementSystem.csproj
 │   ├── README.md
 │   └── .gitignore
-├── 02-Next-Project/
-├── 03-Next-Project/
-├── 04-Next-Project/
+├── 02-Next-Project/ (planned, not yet implemented)
+├── 03-Next-Project/ (planned, not yet implemented)
+├── 04-Next-Project/ (planned, not yet implemented)
 ├── README.md
 └── .gitignore
